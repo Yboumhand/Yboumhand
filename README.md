@@ -156,9 +156,9 @@ class Yassine:
 
 | Badge | Certification | Issuer | Date |
 |-------|--------------|--------|------|
+| 🏅 | **Intro to Deep Learning** | Kaggle | May 2026 |
 | 🏅 | **GitHub Foundations** | DataCamp | Mars 2026 |
 | 🏅 | **Intermediate Python** | Frontend Masters | Septembre 2025 |
-| 🏅 | **Bash Programming** | MindLuster | Mars 2025 |
 
 </div>
 
@@ -170,7 +170,7 @@ class Yassine:
 ```
 [INFO]  Currently deepening expertise in → Deep Learning & Transformers
 [INFO]  Side quest → Content creation on YouTube 🎬 & Jogging 🏃
-[OPEN]  Actively seeking PFA Internship in AI / Data / ML — June 2026
+[OPEN]  Actively seeking PFE Internship in Data / ML / AI — Junuary 2027
 ```
 
 <br/>
