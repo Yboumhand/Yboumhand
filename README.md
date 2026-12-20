@@ -22,7 +22,7 @@ class Yassine:
     location = "Rabat, Morocco 🇲🇦"
     school   = "ENSA Khouribga — Final-year Computer & Data Engineering student (Class of 2027)"
     status   = "🟢 Open to PFE Internship (6 months) — available late January"
-    focus    = ["Data Engineering", "Data Analytics", "Machine Learning", "Big Data"]
+    focus    = ["Data Engineering", "Data Science", "IA Engineering", "Machine Learning"]
     mindset  = "From messy data to meaningful decisions — that's where I live."
 ```
 
